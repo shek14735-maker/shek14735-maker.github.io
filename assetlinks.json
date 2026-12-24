@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.shek14735_maker.twa",
+        "sha256_cert_fingerprints": ["15:2E:AA:DE:2E:C9:2C:D3:6A:09:CC:B1:19:62:7E:52:E4:9D:09:17:DA:8E:A2:27:3E:5D:2D:19:DD:E0:35:9B"]
+      }
+    }]
+    
